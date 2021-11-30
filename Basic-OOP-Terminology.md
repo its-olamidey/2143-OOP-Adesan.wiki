@@ -206,7 +206,7 @@ Static functions are helpful as they do not rely on an instantiated member of wh
 Static functions can provide functionality related to an a particular class without requiring the programmer to first create an instance of that class.
 
 # **Virtual**
- Am going to start of by saying a virtual function is not necessary, a virtual function is a member function in the base class that we expect to redefine in the subclass. A virtual function is used in the base class in order to ensure that a function is overridden. The destructor of a base class should always be virtual. 
+ Am going to start of by saying a virtual function is not necessary, a virtual function is a member function in the base class that we expect to redefine in the subclass. A virtual function is used in the base class in order to ensure that a function is overridden. The destructor of a base class should always be virtual. Virtual functions ensure that the correct function is called for an object, regardless of the type of reference (or pointer) used for function call.
 class Base {
 
    public:
@@ -260,4 +260,6 @@ https://stackoverflow.com/questions/8596461/in-c-what-is-the-difference-between-
 https://stackify.com/oop-concept-polymorphism/
 
 https://www.tutorialspoint.com/difference-between-private-public-and-protected-inheritance-in-cplusplus
+
+https://www.programiz.com/cpp-programming/virtual-functions
 
