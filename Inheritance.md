@@ -1,0 +1,4 @@
+# **Inheritance**
+
+From my understanding, Inheritance is the ability for a class to inherit from another class, when inherited it gains all the powers of the class which it is inherited from. In Inheritance we have a Parent class and a child class which can also be called the super class and subclass. The Parent/Super classis the class we inherit from while the Child/Sub class is the class derived from another class. There are 4 types of inheritance which are single, multilevel, multiple and Hierarchical Inheritance. In other to know when to use inheritance we have to understand the relationships between the classes, When we can see a IS-A relationship it shows we should inheritance because its like saying A car is a Vehicle. SO in this case we inherit a car from the vehicle.
+(class B: Public A) , this is a simple syntax for inheritance that shows that class b is going to inherit from class A. Kind-Of is also inheritance.
