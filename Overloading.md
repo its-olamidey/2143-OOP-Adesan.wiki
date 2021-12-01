@@ -2,7 +2,7 @@
 
 When two or more methods in the same class have the same name but different parameter/arguments, its called overloading. Overloading is also a concept of compile time. You can also overload an operator it occurs when changing the way operators work for user defined types like objects and structures.
 
-int test(){}
+```int test(){}
 
 int test(int a){}
 
