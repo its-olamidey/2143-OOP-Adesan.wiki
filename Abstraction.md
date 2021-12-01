@@ -11,8 +11,6 @@ Data abstraction is one of the most essential and important feature of object or
 
 
 
-# **Constructor**
-A constructor in C++ is a special ‘MEMBER FUNCTION’ having the same name as that of its class which is used to initialize some valid values to the data members of an object. It is executed automatically whenever an object of a class is created. The only restriction that applies to the constructor is that it must not have a return type or void. It is because the constructor is automatically called by the compiler and it is normally used to INITIALIZE VALUES. 
 
 # **Encapsulation**
 
