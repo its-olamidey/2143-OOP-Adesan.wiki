@@ -1,3 +1,4 @@
 # **Friend**
 
 A friend function by my understanding is a function which is declared in other to access the private and protected classes. In cases where private data of a class needs to be accessed without using that class's objects, friend functions are needed. This is because a friend function does not belong to the class for which it was declared. Hence, functionality is not restricted to one class. A friend function can be a member of another class or a function that is outside the scope of the class. Friend function is used to share the information of a class that was previously hidden. Friend function can be used for testing code, you would use it were there is tight coupling. When it comes to encapsulation the friend function does not even break it, instead it enhances encapsulation.
+![](https://simplesnippets.tech/wp-content/uploads/2018/03/Friend-Function-C-740x445.png)
