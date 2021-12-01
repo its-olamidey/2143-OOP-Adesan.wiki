@@ -4,35 +4,6 @@ Welcome to the 2143-OOP-Adesan wiki!
 Data abstraction is one of the most essential and important feature of object oriented programming in C++. Abstraction means displaying only essential information and hiding the details. Data abstraction refers to providing only essential information about the data to the outside world, hiding the background details or implementation. For Example when we are riding a bike all we are concerned about is start/stop the bike, we are not concerned about the mechanism of how it works internally, so abstraction is technically like that because only the important part is shown to a user. Anything dealing with design is Abstraction.
 ![](https://www.learnsimpli.com/wp-content/uploads/2019/08/5in.png)
 
-
-# **Virtual**
- Am going to start of by saying a virtual function is not necessary, a virtual function is a member function in the base class that we expect to redefine in the subclass. A virtual function is used in the base class in order to ensure that a function is overridden. The destructor of a base class should always be virtual. Virtual functions ensure that the correct function is called for an object, regardless of the type of reference (or pointer) used for function call.
-class Base {
-
-   public:
-
-    virtual void print() {
-
-        // code
-
-    }
-
-};
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ### **References**
 
 
