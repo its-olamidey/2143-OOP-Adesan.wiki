@@ -1,0 +1,2 @@
+# **Member Variable**
+Member variables are the attributes of an object (from design perspective) and they are kept private to implement encapsulation. These variables can only be accessed using the public member functions. These variables can only be accessed using the public member functions. In object-oriented programming, a member variable (sometimes called a member field) is a variable that is associated with a specific object, and accessible for all its methods (member functions).
