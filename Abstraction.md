@@ -7,9 +7,7 @@ Data abstraction is one of the most essential and important feature of object or
 
 
 
-# **Polymorphism**
 
-Polymorphism is the ability of a message to be displayed in more than one form. It describes the concept that different classes can be used with the same interface. Each of these classes can provide its own implementation of the interface. C++ supports two kinds of polymorphism. You can overload a method with different sets of parameters. This is called static polymorphism because the compiler statically binds the method call to a specific method. Within an inheritance hierarchy, a subclass can override a method of its superclass. If you instantiate the subclass, the JVM will always call the overridden method, even if you cast the subclass to its superclass. That is called dynamic polymorphism. Compile time polymorphism is achieved through method overloading.
 
 # **Public / Private / Protected**
 
