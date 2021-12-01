@@ -1,3 +1,4 @@
 # **Object**
 
 Object is an instance of a class, objects are the things you think about first in designing a program and they are also the units of code that are eventually derived from the process. In between, each object is made into a generic class of object and even more generic classes are defined so that objects can share models and reuse the class definitions in their code. Each object is an instance of a particular class or subclass with the class's own methods or procedures and data variables .An object is what actually runs in the computer.
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNdOC3i-Tp3RcDppEVbw5r8yFMvwF1Atbvjw&usqp=CAU)
