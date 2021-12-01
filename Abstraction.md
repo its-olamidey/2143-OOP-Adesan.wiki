@@ -6,13 +6,6 @@ Data abstraction is one of the most essential and important feature of object or
 
 
 
-
-
-
-# **Object**
-
-Object is an instance of a class, objects are the things you think about first in designing a program and they are also the units of code that are eventually derived from the process. In between, each object is made into a generic class of object and even more generic classes are defined so that objects can share models and reuse the class definitions in their code. Each object is an instance of a particular class or subclass with the class's own methods or procedures and data variables .An object is what actually runs in the computer.
-
 # **Overloading**
 
 When two or more methods in the same class have the same name but different parameter/arguments, its called overloading. Overloading is also a concept of compile time. You can also overload an operator it occurs when changing the way operators work for user defined types like objects and structures.
